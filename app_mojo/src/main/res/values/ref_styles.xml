@@ -1,0 +1,6 @@
+<resources>
+    <style name="RefAccent" parent="ThemeOverlay.AppCompat">
+        <item name="colorAccent">#4FD1C5</item>
+        <item name="colorControlActivated">#4FD1C5</item>
+    </style>
+</resources>
